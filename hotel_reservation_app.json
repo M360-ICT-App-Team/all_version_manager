@@ -1,0 +1,16 @@
+{
+  "success": true,
+  "message": "The request is ok",
+  "data": {
+    "app_name": "THE HOTEL 360",
+    "package_name": "com.t360.thehotel360",
+    "play_store_version": "1.0.2",
+    "app_store_version": "1.0.2",
+    "force_update_android": false,
+    "force_update_ios": false,
+    "pause_android": false,
+    "pause_ios": false,
+    "play_store_link": "https://play.google.com/store/apps/details?id=com.t360.thehotel360",
+    "app_store_link": "https://apps.apple.com/us/app/the-hotel-360/id6830633934"
+  }
+}
