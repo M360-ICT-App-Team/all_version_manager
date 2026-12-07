@@ -5,7 +5,7 @@
     "app_name": "THE HOTEL 360",
     "package_name": "com.t360.thehotel360",
     "play_store_version": "1.0.5",
-    "app_store_version": "1.0.2",
+    "app_store_version": "1.0.5",
     "force_update_android": true,
     "force_update_ios": true,
     "pause_android": false,
