@@ -4,7 +4,7 @@
     "data": {
         "app_name": "Kazi OTA",
         "package_name": "com.m360ict.kaziota",
-        "play_store_version": "1.0.3",
+        "play_store_version": "1.0.0",
         "app_store_version": "",
         "microsoft_store_version": "",
         "force_update": false,
