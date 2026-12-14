@@ -4,8 +4,8 @@
     "data": {
         "app_name": "Trabill",
         "package_name": "com.m360ict.trabill",
-        "play_store_version": "1.0.3+5",
-        "app_store_version": "1.0.8",
+        "play_store_version": "1.0.4+6",
+        "app_store_version": "1.0.9",
         "microsoft_store_version": "1.0.0+1",
         "force_update": false,
         "pause_android": false,
